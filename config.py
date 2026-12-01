@@ -1,0 +1,17 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+COINGECKO_API_KEY = os.getenv("COINGECKO_API_KEY", "").strip()
+COINGECKO_BASE_URL = "https://api.coingecko.com/api/v3"
+
+CRYPTOS = {
+    "Bitcoin": "bitcoin",
+    "Ethereum": "ethereum",
+}
+
+STOCKS = {
+    "Apple": "AAPL",
+    "NVIDIA": "NVDA",
+}
